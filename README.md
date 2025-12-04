@@ -56,5 +56,5 @@ You can customize the statement processing by modifying the `statement_processor
 ## Constants
 
 The following constants are defined in `main_dashboard.py`:
-- RENT_COST: $650 (monthly)
-- WIFI_COST: $12.50 (monthly) 
+- RENT_COST 
+- WIFI_COST
