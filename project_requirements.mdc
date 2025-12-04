@@ -1,0 +1,61 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+Project Overview Document
+
+
+GOAL OF PROJECT:
+The goal of this project is too create a dashboard that tracks everything financial in my life, one like Empower offers, but this should connect to my digital assets and crypto currency balances as well. This dashboard is intended for me only and will work by collecting downloaded statements that I provide and reading the values from them. This can be done similar to the CreditCardWithDashboard.py file.
+
+Project File Folder Overview
+
+Expense Tracker
+            -- bankstatements2024
+            -- bankstatements2025
+            -- paypalstatement2024
+            -- paypalstatement2025
+            -- paystubs2024
+            -- paystubs2025
+            --statements2023 (CREDIT CARD)
+            --statements2024 (CREDIT CARD)
+            --statements2025 (CREDIT CARD)
+            --VenmoStatements2024
+            --VenmoStatements2025
+            --XcelUtilityStatements
+
+VARIABLE OUTLINE:
+I will be importing statements as .pdf files (EXCEPT Venmo will use .csv files AND paystubs which use .mhtml files) for these services below and we should track them by INCOME + INVESTMENT MINUS EXPENSES each having their own import categories. AGAIN THATS INCOME + INVESTMENT - EXPENSES (with categories)
+
+1. HOW WE CALCULATE INCOME: I have paystubs2024 and paystubs2025 which have my pay statements as saved webpage files or .mhtml files. We should organize by monthly income by pay date and sum Gross Amount for each paycheck in that month.
+
+We should also find our VENMO balance which will be payments recieved from others MINUS payments made to others excluding ones of $650 and $12.50 as these our accounted for in EXPENSES.
+
+These can be found in our VenmoStatmements2024 and VenmoStatements2025, this uses .CSV files in their statements, so handle accordingly. We should then SUM up VENMO AS AN INCOME OR EXPENSE EACH MONTH.
+
+
+2. HOW WE CALCULATE INVESMENT
+
+We have paypalstatements2024 and paypalstatements2025 which we will look for payments made to COINBASE inc, and then total up the total we have made to COINBASE. This will be stored as TotalMoneyInvested which is the dollar amount we invested, which will be different than TotalActualInvest which will be our dollar amount we have currently invested.
+
+
+
+3. HOW WE CALCULATE EXPENSES:
+
+Currently [CreditCard.py](mdc:CreditCard.py) Tracks and categorizes EXPENSES from my credit cards. This should be integrated into the project and used as a template on how we will approach collecting the data from other services.
+
+
+GLOBAL MONTHLY EXPENSES: RENT: Global constant should be held at $650 for every Month
+                         WIFI: Internet costs constant should be held at $12.50 for every Month
+
+
+We also need to Calculate XCEL Energy Expenses from XcelUtilitystatements where the statements have been provided in pdf format
+
+After doing this we should be able to see our MONTHLY EXPENSES 
+
+
+How this should be DONE:
+
+Do this in an ORGANIZED manner, if we need seperate files to find our data in each .pdf/.csv then do so, and feed it all to the maindashboard.
+
