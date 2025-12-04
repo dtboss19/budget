@@ -44,7 +44,7 @@ streamlit run main_dashboard.py
 
 The dashboard processes the following types of statements:
 - Bank statements (PDF) - Income from University of St Thomas
-- Venmo statements (CSV) - Income/Expenses (excluding $650 and $12.50 transactions)
+- Venmo statements (CSV) - Income/Expenses (excluding Fixed numbers)
 - PayPal statements (PDF) - Coinbase investment transactions
 - Credit card statements (PDF) - Expense tracking
 - Xcel utility statements (PDF) - Utility bill tracking
